@@ -8,8 +8,8 @@ namespace TCCRM
 {
     public static class AppContext
     {
-        public static LoggedInUser LoggedInMember { get; set; }
+        public static LoggedInMember LoggedInMember { get; set; }
 
-        public static LoggedInUser LoggedInAdmin { get; set; }
+        public static LoggedInMember LoggedInAdmin { get; set; }
     }
 }

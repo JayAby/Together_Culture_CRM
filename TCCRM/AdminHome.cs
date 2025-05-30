@@ -14,12 +14,12 @@ namespace TCCRM
     {
         private AdminMakeEvents makeEvents;
         private AdminViewEvents viewEvents;
-        private LoggedInUser loggedInAdmin;
+        private LoggedInMember loggedInAdmin;
 
         // Variables to manage the expand/collapse states of the sidebar and other containers
         bool eventsCollapse;
         bool sidebarExpand;
-        public AdminHome(LoggedInUser admin)
+        public AdminHome(LoggedInMember admin)
         {
             InitializeComponent();
 

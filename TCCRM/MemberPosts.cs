@@ -16,7 +16,7 @@ namespace TCCRM
         private string connectionString = "server=localhost;database=togetherculturecrm;user=root;password=";
         private MemberHome parentHome;
         private DatabaseOperations dbOps;
-        private LoggedInUser LoggedInMember;
+        private LoggedInMember LoggedInMember;
         private int currentMemberID;
         private DateTime lastFetchedTime = DateTime.MinValue;
 
@@ -24,7 +24,7 @@ namespace TCCRM
         {
             parentHome = home;
         }
-        public MemberPosts(LoggedInUser loggedInMember)
+        public MemberPosts(LoggedInMember loggedInMember)
         {
             InitializeComponent();
 
@@ -58,72 +58,16 @@ namespace TCCRM
                 return;
             }
 
-            try
-            {
-                dbOps.InsertPost(currentMemberID, postContent);
-                txtPosts.Clear();
-                MessageBox.Show("Posts Added Successfully");
-
-                // Load
-                LoadPosts();
-            }
-            catch (Exception ex) {
-                MessageBox.Show($"Error: {ex.Message}");
-            }
         }
 
         private void updatePostsTimer_Tick(object sender, EventArgs e)
         {
-            try
-            {
-                DataTable posts = dbOps.RetreiveNewPosts(lastFetchedTime);
-
-                foreach (DataRow row in posts.Rows)
-                {
-                    AddStyledPostToFlowLayout(
-                        row["Username"].ToString(),
-                        row["Content"].ToString(),
-                        DateTime.Parse(row["CreatedAt"].ToString())
-                    );
-
-                    lastFetchedTime = DateTime.Parse(posts.Rows[0]["CreatedAt"].ToString());
-
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error: {ex.Message}");
-            }
+      
         }
 
         private void LoadPosts()
         {
-            try
-            {
-                DataTable posts = dbOps.RetreivePosts();
-                flowLayoutPosts.Controls.Clear();
 
-                foreach (DataRow row in posts.Rows)
-                {
-                    AddStyledPostToFlowLayout(
-                        row["Username"].ToString(),
-                        row["Content"].ToString(),
-                        DateTime.Parse(row["CreatedAt"].ToString())
-                    );
-
-                    lastFetchedTime = DateTime.Parse(posts.Rows[0]["CreatedAt"].ToString());
-
-                }
-
-                if (posts.Rows.Count > 0)
-                {
-                    lastFetchedTime = DateTime.Parse(posts.Rows[0]["CreatedAt"].ToString());
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error: {ex.Message}");
-            }
         }
 
         private void AddStyledPostToFlowLayout(string username, string content, DateTime createdAt)

@@ -13,8 +13,8 @@ namespace TCCRM
     public partial class AdminMainForm : Form
     {
         private AdminHome adminHome;
-        private LoggedInUser loggedInAdmin;
-        public AdminMainForm(LoggedInUser admin)
+        private LoggedInMember loggedInAdmin;
+        public AdminMainForm(LoggedInMember admin)
         {
             InitializeComponent();
             loggedInAdmin = admin;

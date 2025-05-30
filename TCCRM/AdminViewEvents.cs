@@ -40,8 +40,8 @@ namespace TCCRM
         {
             try
             {
-                DataTable allEvents = dbOps.GetAllEvents();
-                viewEvents.DataSource = allEvents;
+                //DataTable allEvents = dbOps.GetAllEvents();
+                //viewEvents.DataSource = allEvents;
             }
             catch (Exception ex)
             {
@@ -62,8 +62,8 @@ namespace TCCRM
 
             try
             {
-                DataTable filteredEvents = dbOps.GetFilteredEvents(startDate, endDate);
-                viewEvents.DataSource = filteredEvents;
+                //DataTable filteredEvents = dbOps.GetFilteredEvents(startDate, endDate);
+                //viewEvents.DataSource = filteredEvents;
             }
             catch (Exception ex) 
             {

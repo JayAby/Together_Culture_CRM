@@ -15,7 +15,7 @@ namespace TCCRM
     {
         private MemberHome parentHome;
         private ViewProjectPlan viewProjectPlan;
-        private LoggedInUser loggedInMember;
+        private LoggedInMember loggedInMember;
 
         // Method to set a reference of view project plan
         public void SetViewProjectPlan(ViewProjectPlan view)
@@ -27,7 +27,7 @@ namespace TCCRM
         {
             parentHome = home;
         }
-        public CreateNewPlans(LoggedInUser member)
+        public CreateNewPlans(LoggedInMember member)
         {
             InitializeComponent();
 
@@ -59,7 +59,7 @@ namespace TCCRM
                 password: ""
             );
 
-            dbOps.CreateProjectPlan(MemberID, projectTitle, projectDescription);
+            //dbOps.CreateProjectPlan(MemberID, projectTitle, projectDescription);
 
             // Notify ViewProjectPlan to reload the data
             viewProjectPlan?.LoadProjectPlans();

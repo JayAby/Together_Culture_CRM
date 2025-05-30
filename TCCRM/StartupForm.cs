@@ -13,19 +13,17 @@ namespace TCCRM
 {
     public partial class StartupForm : Form
     {
-        private LoggedInUser loggedInMember;
         // Connection string to connect to the database
         string connectionString = "server=localhost;database=togetherculturecrm;user=root;password=";
 
         // Variables to hold the container expansion 
         bool adminExpand;
-        bool memberExpand;
 
         public StartupForm()
         {
             InitializeComponent();
         }
-
+           
         private void StartupForm_FormClosed(object sender, FormClosedEventArgs e)
         {
             // Ensure the application terminates when StartupForm is closed
@@ -62,146 +60,12 @@ namespace TCCRM
             adminTimer.Start();
 
         }
-
-        private void memberTimer_Tick(object sender, EventArgs e)
-        {
-            // Expand or collapse the member container with each timer tick
-            if (memberExpand)
-            {
-                memberContainer.Height -= 10;
-                if (memberContainer.Height <= memberContainer.MinimumSize.Height)
-                {
-                    memberContainer.Height = memberContainer.MinimumSize.Height;
-                    memberExpand = false;
-                    memberTimer.Stop();
-                }
-            }
-            else
-            {
-                memberContainer.Height += 10;
-                if (memberContainer.Height >= memberContainer.MaximumSize.Height)
-                {
-                    memberContainer.Height = memberContainer.MaximumSize.Height;
-                    memberExpand = true;
-                    memberTimer.Stop();
-                }
-            }
-        }
-
-        private void btnMember_Click(object sender, EventArgs e)
-        {
-            memberTimer.Start();
-        }
-
-        private void btnMemberLogin_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                string username = txtMemberUsername.Text;
-                string password = txtMemberPassword.Text;
-
-                // Authenticate User
-                LoggedInUser loggedInMember = ValidateMember(username, password);
-
-                if (loggedInMember != null)
-                {
-                    // Successful Login
-                    MessageBox.Show("Success", "Login Successful!");
-
-                    // Store the logged in member in the global context
-                    AppContext.LoggedInMember = loggedInMember;
-                    Console.WriteLine($"LoggedInMember set: {AppContext.LoggedInMember.MemberID}, {AppContext.LoggedInMember.Username}");
-
-                    // Hide the StartupForm
-                    this.Hide();
-
-                    // Open MemberMainForm and pass the logged-in member
-                    using (MemberMainForm memberForm = new MemberMainForm(loggedInMember))
-                    {
-                        memberForm.ShowDialog(); // Show MemberMainForm as a modal dialog
-                    }
-
-                    // Show the StartupForm again when MemberMainForm is closed
-                    this.Show();
-                }
-                else
-                {
-                    // Error: Invalid credentials
-                    MessageBox.Show("Error", "Invalid Details");
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error: {ex.Message}");
-            }
-        }
-
-
-        // Method to validate the user from the database
-        private LoggedInUser ValidateMember(string username, string password)
-        {
-            try
-            {
-                LoggedInUser loggedInMember = null;
-                string loginQuery = @"
-                    SELECT member_id, user_name, password
-                    FROM Members
-                    WHERE user_name = @Username";
-
-                using (MySqlConnection connection = new MySqlConnection(connectionString))
-                {
-                    connection.Open();
-                    Console.WriteLine("Database connection successful.");
-
-                    using (MySqlCommand command = new MySqlCommand(loginQuery, connection))
-                    {
-                        command.Parameters.AddWithValue("@Username", username);
-
-                        using (MySqlDataReader reader = command.ExecuteReader())
-                        {
-                            if (reader.Read())
-                            {
-                                Console.WriteLine("User found.");
-                                string storedPassword = reader.GetString("password");
-                                int memberID = reader.GetInt32("member_id");
-
-                                // Check if passwords match
-                                if (storedPassword == password)
-                                {
-                                    loggedInMember = new LoggedInUser
-                                    {
-                                        MemberID = memberID,
-                                        Username = username
-                                    };
-                                    Console.WriteLine($"Authentication successful. MemberID: {loggedInMember.MemberID}, Username: {loggedInMember.Username}");
-                                }
-                                else
-                                {
-                                    Console.WriteLine("Password mismatch.");
-                                }
-                            }
-                            else
-                            {
-                                Console.WriteLine("No matching user found.");
-                            }
-                        }
-                    }
-                }
-                return loggedInMember;
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Database Error: {ex.Message}");
-                return null;
-            }
-        }
-
         // Method to validate the admin from the db
-        private LoggedInUser ValidateAdmin(string username, string password)
+        private LoggedInMember ValidateAdmin(string username, string password)
         {
             try
             {
-                LoggedInUser loggedInAdmin = null;
+                LoggedInMember loggedInAdmin = null;
                 string adminLoginQuery = @"
                     SELECT admin_id, user_name, password
                     FROM Admin
@@ -226,7 +90,7 @@ namespace TCCRM
                                 // Password checker
                                 if (storedPassword == password)
                                 {
-                                    loggedInAdmin = new LoggedInUser
+                                    loggedInAdmin = new LoggedInMember
                                     {
                                         AdminID = adminID,
                                         Username = username,
@@ -261,7 +125,7 @@ namespace TCCRM
                 string password = txtAdminPassword.Text;
 
                 // Authenticate user
-                LoggedInUser loggedInAdmin = ValidateAdmin(username, password);
+                LoggedInMember loggedInAdmin = ValidateAdmin(username, password);
 
                 if (loggedInAdmin != null)
                 {
@@ -290,6 +154,20 @@ namespace TCCRM
             {
                 MessageBox.Show($"Error: {ex.Message}");
             }
+        }
+
+        private void btnMember_Click(object sender, EventArgs e)
+        {
+            this.Hide(); 
+
+            using (MemberMainForm memberForm = new MemberMainForm())
+            {
+                memberForm.ShowMemberSignup();
+                memberForm.ShowDialog();
+                memberForm.FormClosed += (s, args) => this.ShowDialog();
+            }
+
+            this.Show();
         }
     }
 }

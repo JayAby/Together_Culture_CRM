@@ -13,14 +13,14 @@ namespace TCCRM
     public partial class AdminMakeEvents : UserControl
     {
         private AdminHome parentHome;
-        private LoggedInUser loggedInAdmin;
+        private LoggedInMember loggedInAdmin;
 
         public void SetParentHome(AdminHome home)
         {
             parentHome = home;
         }
 
-        public AdminMakeEvents(LoggedInUser admin)
+        public AdminMakeEvents(LoggedInMember admin)
         {
             InitializeComponent();
 
@@ -54,7 +54,7 @@ namespace TCCRM
                 password: ""
             );
 
-            dbOps.MakeEvents(adminID, eventTitle, eventDescription, eventDay, startTime, endTime, location);
+            //dbOps.MakeEvents(adminID, eventTitle, eventDescription, eventDay, startTime, endTime, location);
 
             // Reload data
             // Code to reload data so that view events can get new events

@@ -138,7 +138,7 @@
             this.profileContainer.MaximumSize = new System.Drawing.Size(284, 158);
             this.profileContainer.MinimumSize = new System.Drawing.Size(130, 158);
             this.profileContainer.Name = "profileContainer";
-            this.profileContainer.Size = new System.Drawing.Size(130, 158);
+            this.profileContainer.Size = new System.Drawing.Size(284, 158);
             this.profileContainer.TabIndex = 6;
             // 
             // btnDocuments

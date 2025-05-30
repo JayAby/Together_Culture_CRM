@@ -222,7 +222,7 @@
             this.eventsContainer.MaximumSize = new System.Drawing.Size(222, 167);
             this.eventsContainer.MinimumSize = new System.Drawing.Size(222, 54);
             this.eventsContainer.Name = "eventsContainer";
-            this.eventsContainer.Size = new System.Drawing.Size(222, 167);
+            this.eventsContainer.Size = new System.Drawing.Size(222, 54);
             this.eventsContainer.TabIndex = 10;
             // 
             // btnMakeEvents
@@ -279,11 +279,11 @@
             this.connectionContainer.Controls.Add(this.btnConnections);
             this.connectionContainer.Controls.Add(this.btnPosts);
             this.connectionContainer.Controls.Add(this.panel9);
-            this.connectionContainer.Location = new System.Drawing.Point(3, 339);
+            this.connectionContainer.Location = new System.Drawing.Point(3, 226);
             this.connectionContainer.MaximumSize = new System.Drawing.Size(222, 171);
             this.connectionContainer.MinimumSize = new System.Drawing.Size(222, 47);
             this.connectionContainer.Name = "connectionContainer";
-            this.connectionContainer.Size = new System.Drawing.Size(222, 47);
+            this.connectionContainer.Size = new System.Drawing.Size(222, 50);
             this.connectionContainer.TabIndex = 12;
             // 
             // btnChats
@@ -357,7 +357,7 @@
             // panel7
             // 
             this.panel7.Controls.Add(this.btnNotifications);
-            this.panel7.Location = new System.Drawing.Point(3, 392);
+            this.panel7.Location = new System.Drawing.Point(3, 282);
             this.panel7.Name = "panel7";
             this.panel7.Size = new System.Drawing.Size(222, 51);
             this.panel7.TabIndex = 13;
@@ -380,7 +380,7 @@
             // panel8
             // 
             this.panel8.Controls.Add(this.btnLogout);
-            this.panel8.Location = new System.Drawing.Point(3, 449);
+            this.panel8.Location = new System.Drawing.Point(3, 339);
             this.panel8.Name = "panel8";
             this.panel8.Size = new System.Drawing.Size(222, 51);
             this.panel8.TabIndex = 14;

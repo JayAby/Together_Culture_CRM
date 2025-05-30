@@ -12,36 +12,74 @@ namespace TCCRM
 {
     public partial class MemberMainForm : Form
     {
+        private MemberSignup memberSignup;
+        private MemberLogin memberLogin;
         private MemberHome memberHome;
         private MemberKeyPolicies memberKeyPolicies;
-        private LoggedInUser loggedInMember;
+        private LoggedInMember loggedInMember;
 
-        public MemberMainForm(LoggedInUser loggedInMember)
+        public MemberMainForm()
         {
             InitializeComponent();
+            ShowMemberLogin();
+        }
 
-            this.loggedInMember = loggedInMember;
+        public void ShowMemberSignup()
+        {
+            this.Controls.Clear();
 
-            // Initialize MemberHome as the default view
-            memberHome = new MemberHome(loggedInMember)
+            // Intialize if null
+            if (memberSignup == null)
             {
-                Dock = DockStyle.Fill
-            };
+                memberSignup = new MemberSignup
+                {
+                    Dock = DockStyle.Fill
+                };
+                memberSignup.OnSwitchToLogin += ShowMemberLogin;
 
-            // Add MemberHome to MainForm
+            }
+            // Add MemberSignup to MainForm
+            this.Controls.Add(memberSignup);
+
+        }
+
+        public void ShowMemberLogin()
+        {
+            this.Controls.Clear();
+
+            if (memberLogin == null)
+            {
+                memberLogin = new MemberLogin
+                {
+                    Dock = DockStyle.Fill
+                };
+                memberLogin.OnLoginSuccess += ShowMemberHome;
+                memberLogin.OnSwitchToSignup += ShowMemberSignup;
+
+            }
+
+            this.Controls.Add(memberLogin);
+
+        }
+
+        public void ShowMemberHome()
+        {
+            this.Controls.Clear();
+
+            if (memberHome == null)
+            {
+                memberHome = new MemberHome
+                {
+                    Dock = DockStyle.Fill
+                };
+            }
+
             this.Controls.Add(memberHome);
-
-            // Initialize MemberKeyPolices
-            memberKeyPolicies = new MemberKeyPolicies
-            {
-                Dock = DockStyle.Fill,
-                Visible = false
-            };
         }
 
 
-        // Return Home
-        public void ReturnHome()
+    // Return Home
+    public void ReturnHome()
         {
             memberHome.Visible = true;
             memberKeyPolicies.Visible= false;

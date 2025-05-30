@@ -10,14 +10,14 @@ namespace TCCRM
         private List<ProjectPlan> projectPlans;
         private DatabaseOperations dbOps;
         private MemberHome parentHome;
-        private LoggedInUser loggedInMember; // Store the logged in member
+        private LoggedInMember loggedInMember; // Store the logged in member
 
         public void SetParentHome(MemberHome home)
         {
             parentHome = home;
         }
 
-        public ViewProjectPlan(LoggedInUser member)
+        public ViewProjectPlan(LoggedInMember member)
         {
             InitializeComponent();
 
@@ -42,7 +42,7 @@ namespace TCCRM
         public void LoadProjectPlans()
         {
             // Fetch project plans from DB
-            projectPlans = dbOps.GetProjectPlans(loggedInMember.MemberID);
+            //projectPlans = dbOps.GetProjectPlans(loggedInMember.MemberID);
 
             // Populate the DataGridView
             dataGridViewProjectPlans.Rows.Clear(); // Clear previous rows

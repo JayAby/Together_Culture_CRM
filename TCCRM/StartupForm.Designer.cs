@@ -37,16 +37,9 @@
             this.lblPassword = new System.Windows.Forms.Label();
             this.txtAdminUsername = new System.Windows.Forms.TextBox();
             this.lblAdmin = new System.Windows.Forms.Label();
-            this.memberContainer = new System.Windows.Forms.Panel();
-            this.btnMemberLogin = new System.Windows.Forms.Button();
-            this.txtMemberPassword = new System.Windows.Forms.TextBox();
-            this.lblMemberPassword = new System.Windows.Forms.Label();
-            this.txtMemberUsername = new System.Windows.Forms.TextBox();
-            this.lblMemberUsername = new System.Windows.Forms.Label();
             this.adminTimer = new System.Windows.Forms.Timer(this.components);
             this.memberTimer = new System.Windows.Forms.Timer(this.components);
             this.adminContainer.SuspendLayout();
-            this.memberContainer.SuspendLayout();
             this.SuspendLayout();
             // 
             // btnAdmin
@@ -61,7 +54,7 @@
             // 
             // btnMember
             // 
-            this.btnMember.Location = new System.Drawing.Point(240, 27);
+            this.btnMember.Location = new System.Drawing.Point(359, 382);
             this.btnMember.Name = "btnMember";
             this.btnMember.Size = new System.Drawing.Size(141, 73);
             this.btnMember.TabIndex = 1;
@@ -126,63 +119,6 @@
             this.lblAdmin.TabIndex = 1;
             this.lblAdmin.Text = "Username:";
             // 
-            // memberContainer
-            // 
-            this.memberContainer.Controls.Add(this.btnMemberLogin);
-            this.memberContainer.Controls.Add(this.txtMemberPassword);
-            this.memberContainer.Controls.Add(this.lblMemberPassword);
-            this.memberContainer.Controls.Add(this.btnMember);
-            this.memberContainer.Controls.Add(this.txtMemberUsername);
-            this.memberContainer.Controls.Add(this.lblMemberUsername);
-            this.memberContainer.Location = new System.Drawing.Point(129, 323);
-            this.memberContainer.MaximumSize = new System.Drawing.Size(600, 276);
-            this.memberContainer.MinimumSize = new System.Drawing.Size(600, 103);
-            this.memberContainer.Name = "memberContainer";
-            this.memberContainer.Size = new System.Drawing.Size(600, 117);
-            this.memberContainer.TabIndex = 5;
-            // 
-            // btnMemberLogin
-            // 
-            this.btnMemberLogin.Location = new System.Drawing.Point(252, 235);
-            this.btnMemberLogin.Name = "btnMemberLogin";
-            this.btnMemberLogin.Size = new System.Drawing.Size(75, 38);
-            this.btnMemberLogin.TabIndex = 6;
-            this.btnMemberLogin.Text = "Login";
-            this.btnMemberLogin.UseVisualStyleBackColor = true;
-            this.btnMemberLogin.Click += new System.EventHandler(this.btnMemberLogin_Click);
-            // 
-            // txtMemberPassword
-            // 
-            this.txtMemberPassword.Location = new System.Drawing.Point(271, 188);
-            this.txtMemberPassword.Name = "txtMemberPassword";
-            this.txtMemberPassword.Size = new System.Drawing.Size(100, 22);
-            this.txtMemberPassword.TabIndex = 4;
-            // 
-            // lblMemberPassword
-            // 
-            this.lblMemberPassword.AutoSize = true;
-            this.lblMemberPassword.Location = new System.Drawing.Point(178, 188);
-            this.lblMemberPassword.Name = "lblMemberPassword";
-            this.lblMemberPassword.Size = new System.Drawing.Size(70, 16);
-            this.lblMemberPassword.TabIndex = 3;
-            this.lblMemberPassword.Text = "Password:";
-            // 
-            // txtMemberUsername
-            // 
-            this.txtMemberUsername.Location = new System.Drawing.Point(271, 126);
-            this.txtMemberUsername.Name = "txtMemberUsername";
-            this.txtMemberUsername.Size = new System.Drawing.Size(100, 22);
-            this.txtMemberUsername.TabIndex = 2;
-            // 
-            // lblMemberUsername
-            // 
-            this.lblMemberUsername.AutoSize = true;
-            this.lblMemberUsername.Location = new System.Drawing.Point(178, 126);
-            this.lblMemberUsername.Name = "lblMemberUsername";
-            this.lblMemberUsername.Size = new System.Drawing.Size(73, 16);
-            this.lblMemberUsername.TabIndex = 1;
-            this.lblMemberUsername.Text = "Username:";
-            // 
             // adminTimer
             // 
             this.adminTimer.Interval = 5;
@@ -191,21 +127,18 @@
             // memberTimer
             // 
             this.memberTimer.Interval = 5;
-            this.memberTimer.Tick += new System.EventHandler(this.memberTimer_Tick);
             // 
             // StartupForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(909, 658);
-            this.Controls.Add(this.memberContainer);
+            this.Controls.Add(this.btnMember);
             this.Controls.Add(this.adminContainer);
             this.Name = "StartupForm";
             this.Text = "StartupForm";
             this.adminContainer.ResumeLayout(false);
             this.adminContainer.PerformLayout();
-            this.memberContainer.ResumeLayout(false);
-            this.memberContainer.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -220,12 +153,6 @@
         private System.Windows.Forms.Label lblPassword;
         private System.Windows.Forms.TextBox txtAdminUsername;
         private System.Windows.Forms.Button btnAdminLogin;
-        private System.Windows.Forms.Panel memberContainer;
-        private System.Windows.Forms.Button btnMemberLogin;
-        private System.Windows.Forms.TextBox txtMemberPassword;
-        private System.Windows.Forms.Label lblMemberPassword;
-        private System.Windows.Forms.TextBox txtMemberUsername;
-        private System.Windows.Forms.Label lblMemberUsername;
         private System.Windows.Forms.Timer adminTimer;
         private System.Windows.Forms.Timer memberTimer;
     }

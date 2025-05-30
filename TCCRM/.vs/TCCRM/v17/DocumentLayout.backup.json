@@ -3,56 +3,100 @@
   "WorkspaceRootPath": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:MemberHome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:ViewProjectPlan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DatabaseOperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:DatabaseOperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\StartupForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:StartupForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\loggedinmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:loggedinmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberChat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:MemberChat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AppContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:AppContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:membersignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:CreateCRMTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\LoggedInUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:LoggedInUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\membermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:membermainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\membersignup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:membersignup.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\detailsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:detailsvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberchat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberchat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberposts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\viewprojectplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:viewprojectplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\viewprojectplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:viewprojectplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\startupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:startupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\createnewplans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:createnewplans.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\adminviewevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:adminviewevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\adminmakeevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:adminmakeevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|c:\\users\\jo3l\\desktop\\aru\\2\\softwareengineering\\together_culture_crm\\tccrm\\memberkeypolicies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:memberkeypolicies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\startupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:startupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4592458A-42C9-4BD7-8137-7E7C76AD3837}|TCCRM.csproj|solutionrelative:CreateCRMTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,17 +106,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 13,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 16,
               "Title": "StartupForm.cs",
               "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\StartupForm.cs",
               "RelativeDocumentMoniker": "StartupForm.cs",
               "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\StartupForm.cs",
               "RelativeToolTip": "StartupForm.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAMAAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAswJ4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-17T21:28:55.315Z",
               "IsPinned": true,
@@ -84,19 +128,212 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MemberSignup.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs",
-              "RelativeDocumentMoniker": "MemberSignup.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs [Design]",
-              "RelativeToolTip": "MemberSignup.cs [Design]",
+              "DocumentIndex": 9,
+              "Title": "MemberSignup.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.Designer.cs",
+              "RelativeDocumentMoniker": "MemberSignup.Designer.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.Designer.cs",
+              "RelativeToolTip": "MemberSignup.Designer.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAwLEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-05-22T19:30:34.428Z",
+              "WhenOpened": "2025-05-27T16:42:55.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DetailsValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DetailsValidator.cs",
+              "RelativeDocumentMoniker": "DetailsValidator.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DetailsValidator.cs",
+              "RelativeToolTip": "DetailsValidator.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T16:22:26.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MemberPosts.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs",
+              "RelativeDocumentMoniker": "MemberPosts.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs [Design]",
+              "RelativeToolTip": "MemberPosts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:46:34.543Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 15,
+              "Title": "ViewProjectPlan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs",
+              "RelativeDocumentMoniker": "ViewProjectPlan.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs [Design]",
+              "RelativeToolTip": "ViewProjectPlan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:45:36.674Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoggedInMember.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\LoggedInMember.cs",
+              "RelativeDocumentMoniker": "LoggedInMember.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\LoggedInMember.cs",
+              "RelativeToolTip": "LoggedInMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:34:27.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViewProjectPlan.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs",
+              "RelativeDocumentMoniker": "ViewProjectPlan.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs",
+              "RelativeToolTip": "ViewProjectPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:21:53.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MemberPosts.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs",
+              "RelativeDocumentMoniker": "MemberPosts.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs",
+              "RelativeToolTip": "MemberPosts.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:21:45.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MemberChat.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberChat.cs",
+              "RelativeDocumentMoniker": "MemberChat.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberChat.cs",
+              "RelativeToolTip": "MemberChat.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAhwC8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:20:50.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CreateNewPlans.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateNewPlans.cs",
+              "RelativeDocumentMoniker": "CreateNewPlans.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateNewPlans.cs",
+              "RelativeToolTip": "CreateNewPlans.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAWwD0AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:20:33.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminViewEvents.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AdminViewEvents.cs",
+              "RelativeDocumentMoniker": "AdminViewEvents.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AdminViewEvents.cs",
+              "RelativeToolTip": "AdminViewEvents.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwEEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:20:07.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AdminMakeEvents.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AdminMakeEvents.cs",
+              "RelativeDocumentMoniker": "AdminMakeEvents.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AdminMakeEvents.cs",
+              "RelativeToolTip": "AdminMakeEvents.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAvwDgAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:19:41.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberHome.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs",
+              "RelativeDocumentMoniker": "MemberHome.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs",
+              "RelativeToolTip": "MemberHome.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:13:50.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MemberKeyPolicies.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberKeyPolicies.cs",
+              "RelativeDocumentMoniker": "MemberKeyPolicies.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberKeyPolicies.cs [Design]",
+              "RelativeToolTip": "MemberKeyPolicies.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T15:13:40.118Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MemberSignup.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs",
+              "RelativeDocumentMoniker": "MemberSignup.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs",
+              "RelativeToolTip": "MemberSignup.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAawMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-23T13:23:28.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseOperations.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DatabaseOperations.cs",
+              "RelativeDocumentMoniker": "DatabaseOperations.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DatabaseOperations.cs",
+              "RelativeToolTip": "DatabaseOperations.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwG4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T23:16:02.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateCRMTables.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs",
+              "RelativeDocumentMoniker": "CreateCRMTables.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs",
+              "RelativeToolTip": "CreateCRMTables.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-02T17:19:22.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "MemberHome.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs",
               "RelativeDocumentMoniker": "MemberHome.cs",
@@ -108,127 +345,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "MemberChat.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberChat.cs",
-              "RelativeDocumentMoniker": "MemberChat.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberChat.cs",
-              "RelativeToolTip": "MemberChat.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-06T02:43:11.675Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "DatabaseOperations.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DatabaseOperations.cs",
-              "RelativeDocumentMoniker": "DatabaseOperations.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\DatabaseOperations.cs",
-              "RelativeToolTip": "DatabaseOperations.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-01T23:16:02.318Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ViewProjectPlan.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs",
-              "RelativeDocumentMoniker": "ViewProjectPlan.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\ViewProjectPlan.cs",
-              "RelativeToolTip": "ViewProjectPlan.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-16T09:31:29.472Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "MemberHome.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs",
-              "RelativeDocumentMoniker": "MemberHome.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberHome.cs",
-              "RelativeToolTip": "MemberHome.cs",
-              "ViewState": "AgIAACsBAAAAAAAAAAArwD0BAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-16T06:01:10.579Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MemberPosts.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs",
-              "RelativeDocumentMoniker": "MemberPosts.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberPosts.cs [Design]",
-              "RelativeToolTip": "MemberPosts.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-05T23:23:27.34Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 22,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-25T18:39:50.876Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AppContext.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AppContext.cs",
-              "RelativeDocumentMoniker": "AppContext.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\AppContext.cs",
-              "RelativeToolTip": "AppContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "MemberLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberLogin.cs",
+              "RelativeDocumentMoniker": "MemberLogin.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberLogin.cs",
+              "RelativeToolTip": "MemberLogin.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowE8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-03T01:43:00.415Z"
+              "WhenOpened": "2025-05-26T16:25:34.772Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "CreateCRMTables.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs",
-              "RelativeDocumentMoniker": "CreateCRMTables.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\CreateCRMTables.cs",
-              "RelativeToolTip": "CreateCRMTables.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAswGcAAAApAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "MemberSignup.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs",
+              "RelativeDocumentMoniker": "MemberSignup.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberSignup.cs [Design]",
+              "RelativeToolTip": "MemberSignup.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-02T17:19:22.261Z"
+              "WhenOpened": "2025-05-26T18:07:22.339Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "LoggedInUser.cs",
-              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\LoggedInUser.cs",
-              "RelativeDocumentMoniker": "LoggedInUser.cs",
-              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\LoggedInUser.cs",
-              "RelativeToolTip": "LoggedInUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "MemberMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberMainForm.cs",
+              "RelativeDocumentMoniker": "MemberMainForm.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberMainForm.cs [Design]",
+              "RelativeToolTip": "MemberMainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-03T00:49:54.659Z"
+              "WhenOpened": "2025-05-23T13:20:51.737Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 6,
+              "Title": "MemberLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberLogin.cs",
+              "RelativeDocumentMoniker": "MemberLogin.cs",
+              "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\MemberLogin.cs [Design]",
+              "RelativeToolTip": "MemberLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T16:22:43.628Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "StartupForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\StartupForm.cs",
               "RelativeDocumentMoniker": "StartupForm.cs",
               "ToolTip": "C:\\Users\\Jo3l\\Desktop\\ARU\\2\\SoftwareEngineering\\Together_Culture_CRM\\TCCRM\\StartupForm.cs [Design]",
               "RelativeToolTip": "StartupForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-12-03T01:09:58.202Z",
+              "WhenOpened": "2025-05-26T12:36:34.51Z",
               "EditorCaption": " [Design]"
             }
           ]

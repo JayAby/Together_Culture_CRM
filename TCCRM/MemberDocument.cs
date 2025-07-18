@@ -13,6 +13,7 @@ namespace TCCRM
     public partial class MemberDocument : UserControl
     {
         private MemberHome parentHome;
+        private LoggedInMember loggedInMember;
 
 
         // Variables to manage the expand/collapse states of the sidebar and other containers
@@ -23,9 +24,11 @@ namespace TCCRM
             parentHome = home;
         }
 
-        public MemberDocument()
+        public MemberDocument(LoggedInMember loggedInMember, MemberHome parent)
         {
             InitializeComponent();
+            this.loggedInMember = loggedInMember;
+            this.parentHome = parent;
         }
 
         private void btnKeyPolicies_Click(object sender, EventArgs e)

@@ -90,11 +90,11 @@ namespace TCCRM
                                 // Password checker
                                 if (storedPassword == password)
                                 {
-                                    loggedInAdmin = new LoggedInMember
-                                    {
-                                        AdminID = adminID,
-                                        Username = username,
-                                    };
+                                    //loggedInAdmin = new LoggedInMember
+                                    //{
+                                    //    AdminID = adminID,
+                                    //    Username = username,
+                                    //};
                                 }
                                 else
                                 {
@@ -133,7 +133,7 @@ namespace TCCRM
 
                     // Store loggedin Admin
                     AppContext.LoggedInAdmin = loggedInAdmin;
-                    Console.WriteLine($"Logged in Admin set: {AppContext.LoggedInAdmin.AdminID}, {AppContext.LoggedInAdmin.Username}");
+                    //Console.WriteLine($"Logged in Admin set: {AppContext.LoggedInAdmin.AdminID}, {AppContext.LoggedInAdmin.Username}");
 
                     // Hide the StartupForm and open AdminMainForm
                      this.Hide();

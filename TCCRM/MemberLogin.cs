@@ -21,7 +21,8 @@ namespace TCCRM
             InitializeComponent();
         }
 
-        public event Action OnLoginSuccess, OnSwitchToSignup;
+        public event Action<LoggedInMember> OnLoginSuccess;
+        public event Action OnSwitchToSignup;
 
         private void txtEmail_Enter(object sender, EventArgs e)
         {
@@ -54,7 +55,7 @@ namespace TCCRM
         {
             if (string.IsNullOrEmpty(txtPassword.Text))
             {
-                txtPassword.Text = "Password";
+                txtPassword.Text = "Enter Password";
                 txtPassword.ForeColor= Color.Gray;
             }
         }
@@ -72,8 +73,7 @@ namespace TCCRM
             {
                 // Open MemberHome with the specific member
                 MessageBox.Show("Member Logged In Successfully");
-                MemberHome home = new MemberHome(loggedIn);
-                home.Show();
+                OnLoginSuccess?.Invoke(loggedIn);
             }
             else
             {

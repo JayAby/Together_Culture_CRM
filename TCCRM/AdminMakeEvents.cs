@@ -36,7 +36,7 @@ namespace TCCRM
             DateTime startTime = dtpStartTime.Value;
             DateTime endTime = dtpEndTime.Value;
             string location = txtLocation.Text;
-            int adminID = loggedInAdmin.AdminID;
+            //int adminID = loggedInAdmin.AdminID;
 
             // Disallow empty fields
             if (string.IsNullOrWhiteSpace(eventTitle) || string.IsNullOrWhiteSpace(eventDescription) 

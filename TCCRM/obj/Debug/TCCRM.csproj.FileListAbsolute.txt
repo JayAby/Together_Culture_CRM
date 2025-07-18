@@ -117,3 +117,4 @@ C:\Users\Jo3l\Desktop\ARU\2\SoftwareEngineering\Together_Culture_CRM\TCCRM\bin\D
 C:\Users\Jo3l\Desktop\ARU\2\SoftwareEngineering\Together_Culture_CRM\TCCRM\bin\Debug\Newtonsoft.Json.xml
 C:\Users\Jo3l\Desktop\ARU\2\SoftwareEngineering\Together_Culture_CRM\TCCRM\bin\Debug\countries.json
 C:\Users\Jo3l\Desktop\ARU\2\SoftwareEngineering\Together_Culture_CRM\TCCRM\obj\Debug\TCCRM.MemberLogin.resources
+C:\Users\Jo3l\Desktop\ARU\2\SoftwareEngineering\Together_Culture_CRM\TCCRM\obj\Debug\TCCRM.exe.config

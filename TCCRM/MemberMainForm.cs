@@ -62,18 +62,16 @@ namespace TCCRM
 
         }
 
-        public void ShowMemberHome()
+        public void ShowMemberHome(LoggedInMember loggedInMember)
         {
-            this.Controls.Clear();
+            this.loggedInMember = loggedInMember;
 
-            if (memberHome == null)
+            memberHome = new MemberHome(loggedInMember)
             {
-                memberHome = new MemberHome
-                {
-                    Dock = DockStyle.Fill
-                };
-            }
+                Dock = DockStyle.Fill
+            };
 
+            this.Controls.Clear();
             this.Controls.Add(memberHome);
         }
 
@@ -90,7 +88,7 @@ namespace TCCRM
             // Check if the logged in meber is set correctly
             if (this.loggedInMember != null)
             {
-                Console.WriteLine($"Logged in Member ID: {this.loggedInMember.MemberID}, Username: {this.loggedInMember.Username}");
+                Console.WriteLine($"Logged in Member ID: {this.loggedInMember.MemberID}");
             }
             else
             {

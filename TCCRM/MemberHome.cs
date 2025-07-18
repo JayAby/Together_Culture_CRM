@@ -31,12 +31,22 @@ namespace TCCRM
         private void btnDocuments_Click(object sender, EventArgs e)
         {
             // Hide other controls and show MemberDocument
+            MemberDocument memberDocument = new MemberDocument(loggedInMember, this);
+            memberDocument.Dock = DockStyle.Fill;
+
+            mainContainer.Controls.Clear();
+            mainContainer.Controls.Add(memberDocument);
 
         }
 
         public void ShowMemberKeyPolicies()
         {
+            MemberKeyPolicies keyPolicies = new MemberKeyPolicies(loggedInMember, this);
+            keyPolicies.SetParentHome(this);
+            keyPolicies.Dock = DockStyle.Fill;
 
+            mainContainer.Controls.Clear();
+            mainContainer.Controls.Add(keyPolicies);
         }
 
         public void CreateNewProjectPlan()

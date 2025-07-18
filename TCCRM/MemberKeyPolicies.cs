@@ -15,15 +15,27 @@ namespace TCCRM
     public partial class MemberKeyPolicies : UserControl
     {
         private MemberHome parentHome;
+        private LoggedInMember loggedInMember;
+        private DatabaseOperations dbOps;
 
         public void SetParentHome(MemberHome home)
         {
             parentHome = home;
         }
 
-        public MemberKeyPolicies()
+        public MemberKeyPolicies(LoggedInMember member, MemberHome memberHome)
         {
             InitializeComponent();
+            this.loggedInMember = member;
+            this.parentHome = memberHome;
+            dbOps = new DatabaseOperations("localhost", "togetherculturecrm", "root", "");
+            LoadPolicy();
+        }
+
+        private void LoadPolicy()
+        {
+            string policyText = dbOps.retreivePolicy(loggedInMember.MemberID);
+            txtPolicyContent.Text = policyText;
         }
 
         private void btnReturn_Click(object sender, EventArgs e)
